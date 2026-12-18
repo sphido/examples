@@ -11,7 +11,7 @@
 	"dependencies": {
 		"@sindresorhus/slugify": "latest",
 		"@sphido/core": "^3.1.1",
-		"@sphido/sitemap": "^4.0.0"
+		"@sphido/sitemap": "^4.0.1"
 	},
 	"devDependencies": {
 		"serve": "latest"
